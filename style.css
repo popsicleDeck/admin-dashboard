@@ -50,3 +50,6 @@ body {
 img {
   width: 20px;
 }
+.sideBar img {
+  filter: invert(100%);
+}
