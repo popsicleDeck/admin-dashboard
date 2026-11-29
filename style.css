@@ -4,9 +4,48 @@ html {
 }
 
 body {
+  font-family: Roboto;
   margin: 0;
   display: grid;
-  grid-template-columns: 1fr 4fr;
+  grid-template-columns: 1fr 3.5fr;
+}
+.sideBar {
+  background-color: #0096ce;
+  font-weight: bold;
+  color: white;
+  padding-right: 20px;
+  width: max(180px, 30vh);
+}
+.logo {
+  display: grid;
+  grid-template-columns: 1fr 3.9fr;
+  align-items: center;
+  gap: 10px;
+  padding-left: 10px;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.logo img {
+  width: 40px;
+  margin: 0;
+}
+.navigations {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+.tab {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  align-items: center;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.tab p {
+  margin: 10px;
+}
+.support {
+  padding-left: 20px;
 }
 img {
   width: 20px;
