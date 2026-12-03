@@ -53,3 +53,28 @@ img {
 .sideBar img {
   filter: invert(100%);
 }
+
+.firstLine {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.userSmall {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+.searchBar img {
+  margin-right: 10px;
+}
+#pfpSmall {
+  width: 40px;
+  border-radius: 50%;
+}
+.userSmall * {
+  margin-right: 30px;
+}
+.userSmall p {
+  display: inline;
+  font-weight: bold;
+}
