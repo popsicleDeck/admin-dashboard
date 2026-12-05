@@ -142,3 +142,13 @@ img {
   height: 35px;
   margin-right: 15px;
 }
+
+.main {
+  background-color: #e0e8ef;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+}
+h2 {
+  margin: 0;
+}
