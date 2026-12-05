@@ -55,10 +55,14 @@ img {
 }
 
 .header {
-  box-shadow: 1px 3px 7px 0px rgba(0, 0, 0, 0.51);
+  box-shadow: 1px 3px 7px 0px rgba(0, 0, 0, 0.2);
   width: 100%;
   padding-top: 10px;
   padding-bottom: 8px;
+  position: relative;
+  left: 0px;
+  top: 0px;
+  z-index: 1;
 }
 .firstLine {
   display: flex;
@@ -149,6 +153,41 @@ img {
   display: grid;
   grid-template-columns: 2.5fr 1fr;
 }
+.cardContainer {
+  margin: 20px;
+}
 h2 {
   margin: 0;
+  margin-bottom: 5px;
+  font-size: 22px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.card {
+  max-width: 400px;
+  min-width: 300px;
+  height: 180px;
+  background-color: white;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow:
+    1px 3px 3px 0px rgba(0, 0, 0, 0.2),
+    6px 0px 0px 0px #fcab40 inset;
+  padding: 10px;
+  padding-right: 15px;
+  padding-left: 20px;
+}
+.cardTitle {
+  font-weight: bold;
+}
+.cardContent p:not(.cardTitle) {
+  color: #636363;
+}
+.cardBtns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
 }
