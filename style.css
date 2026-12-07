@@ -183,11 +183,71 @@ h2 {
 .cardTitle {
   font-weight: bold;
 }
-.cardContent p:not(.cardTitle) {
+.cardContent p:not(.cardTitle),
+.announceContent p,
+.userDescription {
   color: #636363;
 }
 .cardBtns {
   display: flex;
   justify-content: flex-end;
   gap: 10px;
+}
+.announcementContainer {
+  margin-top: 20px;
+}
+.announces {
+  min-width: 200px;
+  margin-right: 20px;
+  display: flex;
+  background-color: white;
+  border-radius: 12px;
+  flex-direction: column;
+  padding: 30px;
+}
+h4,
+.announceContent p {
+  margin: 0;
+}
+.announceContent p:not(#lastChild) {
+  padding-bottom: 20px;
+  box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.13);
+}
+.announceContent h4:not(#firstChild) {
+  margin-top: 10px;
+}
+
+.trend {
+  margin-top: 30px;
+}
+
+.trendingUsers {
+  min-width: 200px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-right: 20px;
+}
+.user p {
+  margin: 0;
+}
+.user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.user img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+}
+.userHandle {
+  font-weight: 500;
+}
+.lastUser {
+  margin-bottom: 0;
+}
+.subRight {
+  margin-bottom: 40px;
 }
