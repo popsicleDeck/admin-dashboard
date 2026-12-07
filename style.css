@@ -1,6 +1,7 @@
 html {
   margin: 0;
   padding: 0;
+  height: 100vh;
 }
 
 body {
@@ -8,6 +9,7 @@ body {
   margin: 0;
   display: grid;
   grid-template-columns: 1fr 3.5fr;
+  height: 100vh;
 }
 .sideBar {
   background-color: #0096ce;
@@ -152,6 +154,7 @@ img {
   box-sizing: border-box;
   display: grid;
   grid-template-columns: 2.5fr 1fr;
+  height: 100%;
 }
 .cardContainer {
   margin: 20px;
